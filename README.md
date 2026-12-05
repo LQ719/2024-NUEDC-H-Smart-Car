@@ -46,6 +46,7 @@ cd 2024-NUEDC-H-Smart-Car
 ## 🎬 智能小车运行演示
 
 2024年电赛H题——自动驾驶小车4圈26秒。
+
 https://github.com/user-attachments/assets/f743d4b0-3071-422d-ba23-d08c635fde4f
 
 
